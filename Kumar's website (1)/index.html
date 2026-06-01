@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kumar Venkatesan — AI Product Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="portfolio/styles.css?v=8" />
+</head>
+<body class="loading">
+
+<!-- ============ LOADING SCREEN ============ -->
+<div id="loader">
+  <div class="loader-top">
+    <div class="loader-label">Portfolio — AI Product</div>
+  </div>
+  <div class="loader-mid">
+    <div class="loader-word" id="loader-word">Discover</div>
+  </div>
+  <div class="loader-bottom">
+    <div class="loader-count" id="loader-count">000</div>
+  </div>
+  <div class="loader-bar"><span id="loader-bar-fill"></span></div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<nav id="nav">
+  <div class="nav-pill" id="nav-pill">
+    <a href="#hero" class="nav-logo" aria-label="Home"><span>KV</span></a>
+    <div class="nav-div"></div>
+    <a href="#hero" class="nav-link active" data-target="home">Home</a>
+    <a href="#work" class="nav-link" data-target="work">Work</a>
+    <a href="#stats" class="nav-link" data-target="resume">Resume</a>
+    <div class="nav-div"></div>
+    <a href="mailto:kumarvenkat770@gmail.com" class="nav-cta">Say hi <span class="arr">↗</span></a>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section id="hero" data-screen-label="Hero">
+  <div class="hero-video">
+    <video id="hero-video" autoplay muted loop playsinline src="uploads/Man_with_blue_cosmic_energy_202605312210.mp4"></video>
+    <div class="ov"></div>
+    <div class="fade"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow blur-in">AI Product · '26</div>
+    <h1 class="hero-name name-reveal">Kumar Venkatesan</h1>
+    <p class="hero-role blur-in">
+      <span class="role-word role-fade" id="role-word"
+            data-roles="AI Product Manager|Ex-Engineer|Strategist|Problem Solver">AI Product Manager</span>,
+      based in Chennai, India.
+    </p>
+    <p class="hero-desc blur-in">I build conversational AI and personalization products across telecom, e-commerce, and security — turning fuzzy, open-ended problems into agents and experiences that move real revenue.</p>
+    <div class="hero-cta blur-in">
+      <a href="#work" class="btn-solid">See work</a>
+      <a href="#contact" class="btn-outline">Reach out ↗</a>
+    </div>
+    <div class="hero-companies blur-in">
+      <span class="cap">Previously</span>
+      <span class="row">Verizon <span class="sep"></span> Incedo <span class="sep"></span> Amazon</span>
+    </div>
+  </div>
+  <div class="scroll-ind">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============ SELECTED WORK ============ -->
+<section id="work" class="sec-pad" data-screen-label="Selected Work">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="tick"></span>Selected Work</div>
+        <h2>Shipped <span class="roman">/</span> <span>products</span></h2>
+        <p>AI products I've taken from messy zero-to-one bets to live, measured experiences — across telecom, security, and commerce.</p>
+      </div>
+      <a href="#contact" class="ghost-btn">View all work <span class="arr">→</span></a>
+    </div>
+
+    <div class="bento">
+      <a href="#work" class="card span7 reveal" data-project="bimodal" data-screen-label="Work / Bi-Modal IVR">
+        <div class="slot-wrap"><image-slot id="work-1" src="portfolio/img/work-1.png?v=1" placeholder="Drop a project shot"></image-slot></div>
+        <div class="halftone"></div>
+        <div class="meta">
+          <div class="k"><span class="tagchip metric">$3M saved / yr</span><span class="tagchip">Conversational AI</span></div>
+          <div class="t">Bi-Modal IVR — Voice + Chat self-service @ Verizon</div>
+        </div>
+        <div class="hover-ov"><span class="view-pill"><span class="vw">View</span> — <em class="font-display">Bi-Modal IVR</em></span></div>
+      </a>
+
+      <a href="#work" class="card span5 reveal" data-project="personalization" data-screen-label="Work / Personalization Platform">
+        <div class="slot-wrap"><image-slot id="work-2" src="portfolio/img/work-2.png?v=1" placeholder="Drop a project shot"></image-slot></div>
+        <div class="halftone"></div>
+        <div class="meta">
+          <div class="k"><span class="tagchip metric">+$1.3M · 13%</span><span class="tagchip">Personalization</span></div>
+          <div class="t">Personalization × Apple Messaging</div>
+        </div>
+        <div class="hover-ov"><span class="view-pill"><span class="vw">View</span> — <em class="font-display">Personalization Platform</em></span></div>
+      </a>
+
+      <a href="#work" class="card span5 reveal" data-project="salesbot" data-screen-label="Work / Sales Bot">
+        <div class="slot-wrap"><image-slot id="work-3" src="portfolio/img/work-3.png?v=1" placeholder="Drop a project shot"></image-slot></div>
+        <div class="halftone"></div>
+        <div class="meta">
+          <div class="k"><span class="tagchip metric">+40% clicks</span><span class="tagchip">AI Sales Bot</span></div>
+          <div class="t">Sales Chatbot personalization</div>
+        </div>
+        <div class="hover-ov"><span class="view-pill"><span class="vw">View</span> — <em class="font-display">Sales Bot</em></span></div>
+      </a>
+
+      <a href="#work" class="card span7 reveal" data-project="ddos" data-screen-label="Work / DDoS Threat Intelligence">
+        <div class="slot-wrap"><image-slot id="work-4" src="portfolio/img/work-4.png?v=1" placeholder="Drop a project shot"></image-slot></div>
+        <div class="halftone"></div>
+        <div class="meta">
+          <div class="k"><span class="tagchip metric">B2B SaaS · 0→1</span><span class="tagchip">Threat Intelligence</span></div>
+          <div class="t">DDoS Threat Intelligence cloud platform @ Incedo</div>
+        </div>
+        <div class="hover-ov"><span class="view-pill"><span class="vw">View</span> — <em class="font-display">DDoS Platform</em></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNAL ============ -->
+<section id="journal" class="sec-pad" data-screen-label="Journal">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="eyebrow"><span class="tick"></span>Writing</div>
+        <h2>Recent <span>thoughts</span></h2>
+        <p>Notes on building with LLMs, evaluating agents, and the craft of AI product management.</p>
+      </div>
+      <a href="#contact" class="ghost-btn">View all <span class="arr">→</span></a>
+    </div>
+
+    <div class="journal-list">
+      <a href="#journal" class="j-entry reveal">
+        <div class="j-thumb"><image-slot id="jr-1" src="portfolio/img/jr-1.png?v=1" placeholder="img"></image-slot></div>
+        <div class="j-main">
+          <div class="jt">Designing a bi-modal IVR people actually <em>finish</em></div>
+          <div class="jx">What $3M of saved call time taught me about self-service.</div>
+        </div>
+        <div class="j-meta"><span>6 min read</span><span>Apr 2026</span></div>
+        <div class="j-arrow">↗</div>
+      </a>
+
+      <a href="#journal" class="j-entry reveal">
+        <div class="j-thumb"><image-slot id="jr-2" src="portfolio/img/jr-2.png?v=1" placeholder="img"></image-slot></div>
+        <div class="j-main">
+          <div class="jt">Personalization that actually moved <em>upgrades</em></div>
+          <div class="jx">How AI/ML on customer behavior drove a 13% trade-in lift.</div>
+        </div>
+        <div class="j-meta"><span>4 min read</span><span>Mar 2026</span></div>
+        <div class="j-arrow">↗</div>
+      </a>
+
+      <a href="#journal" class="j-entry reveal">
+        <div class="j-thumb"><image-slot id="jr-3" src="portfolio/img/jr-3.png?v=1" placeholder="img"></image-slot></div>
+        <div class="j-main">
+          <div class="jt">Backlog triage for a global <em>B2B SaaS</em></div>
+          <div class="jx">Prioritizing a DDoS threat-intel roadmap across 40+ stakeholders.</div>
+        </div>
+        <div class="j-meta"><span>7 min read</span><span>Feb 2026</span></div>
+        <div class="j-arrow">↗</div>
+      </a>
+
+      <a href="#journal" class="j-entry reveal">
+        <div class="j-thumb"><image-slot id="jr-4" src="portfolio/img/jr-4.png?v=1" placeholder="img"></image-slot></div>
+        <div class="j-main">
+          <div class="jt">The 0→1 PM's guide to <em>ambiguity</em></div>
+          <div class="jx">Frameworks for deciding what to build when nobody knows.</div>
+        </div>
+        <div class="j-meta"><span>5 min read</span><span>Jan 2026</span></div>
+        <div class="j-arrow">↗</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPLORATIONS (PARALLAX) ============ -->
+<section id="explore" data-screen-label="Explorations">
+  <div class="explore-pin">
+    <div>
+      <div class="eyebrow" style="justify-content:center"><span class="tick"></span>Explorations</div>
+      <h2>Prototype <span class="roman">/</span> <span>playground</span></h2>
+      <p>Weekend builds, agent demos, and design experiments that never made the roadmap.</p>
+      <a href="#contact" class="ghost-btn">See experiments <span class="arr">→</span></a>
+    </div>
+  </div>
+  <div class="parallax-cols">
+    <div class="pcol a">
+      <div class="pitem"><image-slot id="exp-1" src="portfolio/img/exp-1.png?v=1" placeholder="experiment"></image-slot></div>
+      <div class="pitem"><image-slot id="exp-2" src="portfolio/img/exp-2.png?v=1" placeholder="experiment"></image-slot></div>
+      <div class="pitem"><image-slot id="exp-3" src="portfolio/img/exp-3.png?v=1" placeholder="experiment"></image-slot></div>
+    </div>
+    <div class="pcol b">
+      <div class="pitem"><image-slot id="exp-4" src="portfolio/img/exp-4.png?v=1" placeholder="experiment"></image-slot></div>
+      <div class="pitem"><image-slot id="exp-5" src="portfolio/img/exp-5.png?v=1" placeholder="experiment"></image-slot></div>
+      <div class="pitem"><image-slot id="exp-6" src="portfolio/img/exp-6.png?v=1" placeholder="experiment"></image-slot></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section id="stats" class="sec-pad" data-screen-label="Stats">
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><div class="num">6<span class="accent-text">+</span></div><div class="lbl">Years building product</div></div>
+      <div class="stat"><div class="num">$4.3M<span class="accent-text">+</span></div><div class="lbl">Revenue &amp; savings unlocked</div></div>
+      <div class="stat"><div class="num">40<span class="accent-text">%</span></div><div class="lbl">Lift in customer engagement</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT / FOOTER ============ -->
+<section id="contact" data-screen-label="Contact">
+  <div class="footer-video">
+    <video id="footer-video" autoplay muted loop playsinline></video>
+    <div class="ov"></div>
+  </div>
+  <div class="footer-inner wrap">
+    <div class="marquee">
+      <div class="marquee-track" id="marquee-track">
+        <span>Building with AI <span class="dot">•</span></span>
+        <span>Product Strategy <span class="dot">•</span></span>
+        <span>Conversational AI <span class="dot">•</span></span>
+        <span>0→1 Product <span class="dot">•</span></span>
+        <span>Personalization <span class="dot">•</span></span>
+        <span>Stakeholder Alignment <span class="dot">•</span></span>
+        <span>Roadmap &amp; Prioritization <span class="dot">•</span></span>
+        <span>Building with AI <span class="dot">•</span></span>
+        <span>Product Strategy <span class="dot">•</span></span>
+        <span>Conversational AI <span class="dot">•</span></span>
+        <span>0→1 Product <span class="dot">•</span></span>
+        <span>Personalization <span class="dot">•</span></span>
+        <span>Stakeholder Alignment <span class="dot">•</span></span>
+        <span>Roadmap &amp; Prioritization <span class="dot">•</span></span>
+      </div>
+    </div>
+
+    <div class="contact-cta">
+      <div class="lead">Have an AI problem worth solving?</div>
+      <h3>Let's build it together.</h3>
+      <a href="mailto:kumarvenkat770@gmail.com" class="email-btn">kumarvenkat770@gmail.com <span>↗</span></a>
+    </div>
+
+    <div class="footer-bar">
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/kumar-venkatesan" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">X</a>
+        <a href="#" target="_blank" rel="noopener">GitHub</a>
+        <a href="#" target="_blank" rel="noopener">Substack</a>
+      </div>
+      <div class="availability"><span class="pulse-dot"></span> Available for projects</div>
+    </div>
+    <div class="copyright">© 2026 Kumar Venkatesan — AI Product Manager · Chennai, India</div>
+  </div>
+</section>
+
+<!-- ============ PROJECT MODAL ============ -->
+<div id="project-modal" class="pm" aria-hidden="true">
+  <div class="pm-backdrop" data-close></div>
+  <div class="pm-dialog" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <button class="pm-close" data-close aria-label="Close">✕</button>
+    <div class="pm-scroll">
+      <div class="pm-hero"><img id="pm-img" alt="" /></div>
+      <div class="pm-body">
+        <div class="pm-eyebrow" id="pm-eyebrow"></div>
+        <h2 class="pm-title" id="pm-title"></h2>
+        <p class="pm-lead" id="pm-lead"></p>
+        <div class="pm-stats" id="pm-stats"></div>
+        <div class="pm-sections" id="pm-sections"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SCRIPTS ============ -->
+<script>window.__HLS_SRC = 'https://stream.mux.com/Aa02T7oM1wH5Mk5EEVDYhbZ1ChcdhRsS2m1NYyx4Ua1g.m3u8';</script>
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="portfolio/image-slot.js"></script>
+<script src="portfolio/app.js?v=3"></script>
+</body>
+</html>
